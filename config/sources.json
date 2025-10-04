@@ -1,0 +1,148 @@
+{
+    "html_sources": [
+        {
+            "name": "РБК Финансы",
+            "url": "https://www.rbc.ru/finances/",
+            "type": "html",
+            "selectors": {
+                "article": "a.news-feed__item",
+                "title": "span.news-feed__item__title",
+                "link": "a.news-feed__item",
+                "time": "span.news-feed__item__date",
+                "summary": "div.news-feed__item__text"
+            }
+        },
+        {
+            "name": "РБК Бизнес",
+            "url": "https://www.rbc.ru/business/",
+            "type": "html",
+            "selectors": {
+                "article": "a.news-feed__item",
+                "title": "span.news-feed__item__title",
+                "link": "a.news-feed__item",
+                "time": "span.news-feed__item__date",
+                "summary": "div.news-feed__item__text"
+            }
+        },
+        {
+            "name": "РБК Крипто",
+            "url": "https://www.rbc.ru/crypto/",
+            "type": "html",
+            "selectors": {
+                "article": "a.news-feed__item",
+                "title": "span.news-feed__item__title",
+                "link": "a.news-feed__item",
+                "time": "span.news-feed__item__date",
+                "summary": "div.news-feed__item__text"
+            }
+        },
+        {
+            "name": "Коммерсант Финансы",
+            "url": "https://www.kommersant.ru/finance",
+            "type": "html",
+            "selectors": {
+                "article": "a.uho__link",
+                "title": "a.uho__link",
+                "link": "a.uho__link",
+                "time": "time.uho__date",
+                "summary": "p.uho__text"
+            }
+        },
+        {
+            "name": "Коммерсант Бизнес",
+            "url": "https://www.kommersant.ru/business",
+            "type": "html",
+            "selectors": {
+                "article": "a.uho__link",
+                "title": "a.uho__link",
+                "link": "a.uho__link",
+                "time": "time.uho__date",
+                "summary": "p.uho__text"
+            }
+        },
+        {
+            "name": "Коммерсант Крипто",
+            "url": "https://www.kommersant.ru/krypto",
+            "type": "html",
+            "selectors": {
+                "article": "a.uho__link",
+                "title": "a.uho__link",
+                "link": "a.uho__link",
+                "time": "time.uho__date",
+                "summary": "p.uho__text"
+            }
+        },
+        {
+            "name": "Reuters Finance",
+            "url": "https://www.reuters.com/business/",
+            "type": "html",
+            "selectors": {
+                "article": "a[href*='/article/']",
+                "title": "a[href*='/article/']",
+                "link": "a[href*='/article/']",
+                "time": "time",
+                "summary": "p"
+            }
+        },
+        {
+            "name": "Интерфакс Финансы",
+            "url": "https://www.interfax.ru/finance/",
+            "type": "html",
+            "selectors": {
+                "article": "div.newsTimeline__item",
+                "title": "a.newsTimeline__item__title",
+                "link": "a.newsTimeline__item__title",
+                "time": "time.newsTimeline__item__date",
+                "summary": "div.newsTimeline__item__text"
+            }
+        },
+        {
+            "name": "Интерфакс Крипто",
+            "url": "https://www.interfax.ru/crypto/",
+            "type": "html",
+            "selectors": {
+                "article": "div.newsTimeline__item",
+                "title": "a.newsTimeline__item__title",
+                "link": "a.newsTimeline__item__title",
+                "time": "time.newsTimeline__item__date",
+                "summary": "div.newsTimeline__item__text"
+            }
+        },
+        {
+            "name": "Банки.ру Новости",
+            "url": "https://www.banki.ru/news/",
+            "type": "html",
+            "selectors": {
+                "article": "a.text-color-black",
+                "title": "a.text-color-black",
+                "link": "a.text-color-black",
+                "time": "time.text-size-small",
+                "summary": "div.text-size-default"
+            }
+        },
+        {
+            "name": "Финам Новости",
+            "url": "https://www.finam.ru/news/",
+            "type": "html",
+            "selectors": {
+                "article": "div.news-item",
+                "title": "a.news-title",
+                "link": "a.news-title",
+                "time": "span.news-date",
+                "summary": "div.news-text"
+            }
+        },
+        {
+            "name": "Investing.com Россия",
+            "url": "https://ru.investing.com/news/russian-economy-news",
+            "type": "html",
+            "selectors": {
+                "article": "article.articleItem",
+                "title": "a.title",
+                "link": "a.title",
+                "time": "span.date",
+                "summary": "p.articleSummary"
+            }
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container">
+    <div class="header-actions">
+        <button id="refresh-btn" class="btn btn-primary">🔄 Обновить данные</button>
+        <span class="last-updated">Последнее обновление: <span id="last-update-time">--:--</span></span>
+    </div>
+
+    <div id="loading" class="loading hidden">
+        <div class="radar-spinner"></div>
+        <p>Анализируем новости... RADAR сканирует информационное пространство</p>
+    </div>
+
+    <div id="news-container" class="news-grid">
+        <!-- Новости будут загружены здесь через JavaScript -->
+    </div>
+</div>
+{% endblock %}
